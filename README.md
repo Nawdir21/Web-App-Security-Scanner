@@ -62,7 +62,9 @@ pip install -r requirements.txt
 ```
 Usage
 Basic usage:
+```
 python scanner.py --url "http://localhost:8000/vulnerabilities/xss_r/" --param "name"
+```
 
 If the payload <script>alert(1)</script> is reflected in the response body,
 the tool will print a message like:
